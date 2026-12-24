@@ -1,6 +1,9 @@
-# Pensil Ajaib Skills
-
-Agent skills for writing, reviewing, and validating UX copy on the Pensil Ajaib / Rumah Pendidikan platform, following the Indonesian education copy guidelines.
+<div align="center">
+  <img src=".github/icon.svg" width="64" alt="">
+  <h1>Pensil Ajaib Skills</h1>
+  <p>Agent skills for writing and checking Indonesian UX copy for Rumah Pendidikan.</p>
+  <p><a href="skills/pensil-ajaib/SKILL.md">The skill</a> · <a href="https://www.figma.com/community/plugin/1534466101312445684/pensil-ajaib">Figma plugin</a> · <a href="https://github.com/afnizarnur/pensil-ajaib-skills/issues">Issues</a></p>
+</div>
 
 ## Install
 
@@ -8,14 +11,22 @@ Agent skills for writing, reviewing, and validating UX copy on the Pensil Ajaib 
 npx skills add afnizarnur/pensil-ajaib-skills
 ```
 
-Works with Claude Code and other agents supported by the [`skills`](https://skills.sh) CLI.
+It works with Claude Code and other agents that the [`skills`](https://skills.sh) command supports.
 
-## Skills
+## Use
+
+Ask your agent to write, improve or check UI copy, such as "Write the empty state for a teacher's class list."
 
 | Skill | What it does |
-|-------|--------------|
-| [`pensil-ajaib`](skills/pensil-ajaib/SKILL.md) | Generate and audit UI copy (buttons, dialogs, toasts, errors, tooltips, onboarding) across the Murid, GTK, SPM, and MDLP tribes, including tone, glossary, inclusivity (INC) rules, and character limits per component. |
+| :-- | :-- |
+| [pensil-ajaib](skills/pensil-ajaib/SKILL.md) | Writes and checks buttons, dialogs, toasts, errors, tooltips and onboarding for the Murid, GTK, SPM and MDLP tribes |
 
-## Updates
+It knows each tribe's tone and glossary, the inclusivity (INC) rules, and the character limit of every component.
 
-This repo is a published copy. The guidelines are maintained in a separate source repo and synced here when they change, so please open an issue rather than a pull request for corrections.
+## Corrections
+
+This repo is a published copy. The guidelines are kept in another repo and copied here when they change, so please open an issue instead of a pull request.
+
+## License
+
+© [Afnizar Nur Ghifari](https://afnizarnur.com)
